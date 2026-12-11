@@ -2,7 +2,6 @@ import { FaGithub, FaLinkedin, FaTwitter, FaCode, FaLaptopCode, FaBook, FaEnvelo
 // Add other icons as needed from react-icons
 import profilePhoto from "./photo.jpg";
 import profilePhotoFull from "./photo2.jpg";
-import resumePdf from "./resume.pdf";
 import p1 from "./paper1.pdf";
 import p2 from "./paper2.pdf";
 import p3 from "./paper3.pdf";
@@ -25,7 +24,7 @@ export const personalInfo = {
     phone: "+91 9709229224",
     location: "India",
     about: "By exploring varying areas of computing, I have developed a unique blend of skills. However, my academic journey has sparked a keen interest in Data Science and its related fields such as Machine Learning, Deep Learning, Big Data, Natural Language Processing, Computer Vision and Data Visualization tools like PowerBI and Tableau. These are the areas which I find both challenging and rewarding. This website is my platform for sharing the projects that I work on, and the technologies that I encounter in my explorations.",
-    resumeUrl: resumePdf, // Replace with actual link
+    resumeUrl: "/resume.pdf",
     photoUrl: profilePhoto, // Replace with your photo
     photoFull: profilePhotoFull,
 };
