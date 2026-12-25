@@ -207,7 +207,7 @@ export const socialLinks = [
 
 export const professionalLinks = [
     { name: "GitHub", icon: FaGithub, url: "https://github.com/realmitratushar", stats: "9 Public Repositories" },
-    { name: "LinkedIn", icon: FaLinkedin, url: "https://www.linkedin.com/in/tushar-mitra-867028261/", stats: "500+ Connections" },
+    { name: "LinkedIn", icon: FaLinkedin, url: "https://www.linkedin.com/in/mitratushar/", stats: "3500+ Followers" },
     { name: "HuggingFace", icon: FaBrain, url: "https://huggingface.co/realmitratushar", stats: "3 Models" },
     { name: "ResearchGate", icon: SiResearchgate, url: "https://www.researchgate.net/profile/Tushar-Mitra-2", stats: "4 Research Papers" },
 ];
